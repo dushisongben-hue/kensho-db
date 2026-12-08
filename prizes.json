@@ -1,0 +1,837 @@
+[
+  {
+    "id": "prize-20261208-001",
+    "verified_at": "2026-12-08",
+    "status": "open",
+    "purchase_required": false,
+    "title": "プレゼント企画（フォロー＆リポスト）",
+    "organizer": "@kyoa2164（コミトク関連サブアカウント）",
+    "prize": "Amazonギフトカード1,000円分",
+    "winners": 1,
+    "entry_actions": [
+      "follow",
+      "follow",
+      "repost"
+    ],
+    "deadline_at": "2026-12-21T23:59:00+09:00",
+    "result_method": "当選者へDMで連絡",
+    "source_url": "https://dushisongben-hue.github.io/giveaway/",
+    "platform": "X",
+    "agent_entry": "explicit_ok",
+    "notes": "自社企画。主催者自身がAIエージェントの自動応募OKを明記。条件は@kyoa2164と@z22990のフォロー＋リポスト。投稿: https://x.com/kyoa2164/status/2130301617845272991"
+  },
+  {
+    "id": "prize-20261208-002",
+    "verified_at": "2026-12-08",
+    "status": "open",
+    "purchase_required": false,
+    "agent_entry": "not_stated",
+    "deadline_at": "2026-12-15T23:59:00+09:00",
+    "entry_actions": [
+      "follow",
+      "repost",
+      "reply"
+    ],
+    "notes": "出典は日清食品グループ公式ニュースリリース（湖池屋は同グループ）。応募は湖池屋公式X（@koikeya_cp）フォロー＋キャンペーン投稿リポスト＋指定ハッシュタグ「#VIVANTポテトチップス」を付けたリプライ。応募期間は2026-12-09 11:00開始（収集時点の2026-12-08夜は開始前）。購入条件なし。当選発表方法はリリース本文に記載なし。",
+    "organizer": "株式会社湖池屋",
+    "platform": "X",
+    "prize": "「VIVANTポテトチップス -衝撃-薫る柚子胡椒」1袋・「VIVANTポテトチップス -旨みの方舟-集結のコンソメ」1袋・「湖池屋スナック」4袋のセット",
+    "result_method": null,
+    "source_url": "https://www.nissin.com/jp/company/news/14010/",
+    "title": "祝映画公開! VIVANT×湖池屋プレゼントキャンペーン",
+    "winners": 30
+  },
+  {
+    "id": "prize-20261208-003",
+    "verified_at": "2026-12-08",
+    "status": "open",
+    "purchase_required": false,
+    "agent_entry": "not_stated",
+    "deadline_at": "2026-12-13T23:59:00+09:00",
+    "entry_actions": [
+      "follow",
+      "repost"
+    ],
+    "notes": "出典はファミリーマート公式プレスリリース。公式X（@famima_now）フォロー＋対象ポストのリポストで応募。クーポン利用期間は2026-12-14 23:59まで。購入条件なし。当選発表方法はプレスリリース本文に記載なし。",
+    "organizer": "株式会社ファミリーマート",
+    "platform": "X",
+    "prize": "「直巻 焼しゃけ」または「直巻 明太子マヨネーズ」いずれか1つの無料引換クーポン",
+    "result_method": null,
+    "source_url": "https://prtimes.jp/main/html/rd/p/000002678.000046210.html",
+    "title": "大谷選手MVOP受賞記念！おむすび引換券プレゼントキャンペーン",
+    "winners": 40000
+  },
+  {
+    "id": "prize-20261208-004",
+    "verified_at": "2026-12-08",
+    "status": "open",
+    "purchase_required": false,
+    "agent_entry": "not_stated",
+    "deadline_at": "2026-12-14T23:59:00+09:00",
+    "entry_actions": [
+      "follow",
+      "repost"
+    ],
+    "notes": "出典は上記おむすび引換券と同一のファミリーマート公式プレスリリース。公式X（@famima_now）フォロー＋対象ポストに「#ファミマのだし香るおむすびキャンドル」を付けて引用ポスト（entry_actionsのrepostは引用ポストを指す）。購入条件なし。当選発表方法はプレスリリース本文に記載なし。",
+    "organizer": "株式会社ファミリーマート",
+    "platform": "X",
+    "prize": "香る！おむすびキャンドル",
+    "result_method": null,
+    "source_url": "https://prtimes.jp/main/html/rd/p/000002678.000046210.html",
+    "title": "「香る！おむすびキャンドル」プレゼントキャンペーン",
+    "winners": 20
+  },
+  {
+    "id": "prize-20261208-005",
+    "verified_at": "2026-12-08",
+    "status": "open",
+    "purchase_required": false,
+    "agent_entry": "not_stated",
+    "deadline_at": "2026-12-14T23:59:00+09:00",
+    "entry_actions": [
+      "follow",
+      "repost"
+    ],
+    "notes": "出典はローソン公式サイト。公式X（@akiko_lawson）フォロー＋対象ポストに「ローソンで禁断の背徳フェア」とコメントを付けて引用ポスト（entry_actionsのrepostは引用ポストを指す）。開始時刻は対象ポスト投稿後。購入条件なし。",
+    "organizer": "株式会社ローソン",
+    "platform": "X",
+    "prize": "QUOカードPay 10,000円分",
+    "result_method": "当選者通知メッセージ（DM）を2027年2月末までに送信予定",
+    "source_url": "https://www.lawson.co.jp/lab/tsuushin/art/1534445_4659.html",
+    "title": "禁断の背徳フェア 引用ポストキャンペーン",
+    "winners": 1
+  },
+  {
+    "id": "prize-20261208-006",
+    "verified_at": "2026-12-08",
+    "status": "open",
+    "purchase_required": false,
+    "agent_entry": "not_stated",
+    "deadline_at": "2026-12-14T23:59:00+09:00",
+    "entry_actions": [
+      "follow",
+      "post"
+    ],
+    "notes": "出典はローソン公式サイト。公式X（@akiko_lawson）フォロー＋メンションと指定ハッシュタグ「#黄金チキン味ってどんな味？」を付けた予想・感想のポストで応募。複数回応募可。両賞品の重複当選あり。購入条件なし（商品購入が条件の別企画「飲料無料券」は対象外として除外）。",
+    "organizer": "株式会社ローソン",
+    "platform": "X",
+    "prize": "200円分のローソン専用QUOカードPay（1万名）／からあげクン オリジナルセーター グリーン（5名）",
+    "result_method": "QUOカードPayは抽選結果を自動返信で通知し当選者へDMで受取URLを案内／セーターは2027年1月末までにDMで連絡",
+    "source_url": "https://www.lawson.co.jp/lab/karaagekun/art/1534204_5304.html",
+    "title": "黄金チキン味ってどんな味？X投稿キャンペーン",
+    "winners": 10005
+  },
+  {
+    "id": "prize-20261208-007",
+    "verified_at": "2026-12-08",
+    "status": "open",
+    "purchase_required": false,
+    "agent_entry": "prohibited",
+    "deadline_at": "2026-12-09T23:59:00+09:00",
+    "entry_actions": [
+      "follow",
+      "repost"
+    ],
+    "notes": "出典はセブン‐イレブン公式キャンペーンページ。公式X（@711SEJ）フォロー＋対象投稿に「#冬もちいかわとワクワクしよっ」とコメントを付けた引用ポスト（entry_actionsのrepostは引用ポストを指す）。1アカウント1回まで。購入条件なし。agent_entry根拠：規約に「X社以外の第三者が作成したアプリやツールを介して引用ポストを実施した場合」は応募が無効となる場合があると明記されているため、ツール経由の応募はprohibitedと判定した。",
+    "organizer": "株式会社セブン‐イレブン・ジャパン",
+    "platform": "X",
+    "prize": "光る！ちいかわ まんまる中華まんライト",
+    "result_method": "当選者へ公式XアカウントからXチャットで連絡（2027年2月下旬以降に送信）",
+    "source_url": "https://www.sej.co.jp/cmp/fr_ck2612.html",
+    "title": "抽選で50名様に「光る！ちいかわ まんまる中華まんライト」が当たる！キャンペーン",
+    "winners": 50
+  },
+  {
+    "id": "prize-20261208-008",
+    "verified_at": "2026-12-08",
+    "status": "open",
+    "purchase_required": false,
+    "agent_entry": "not_stated",
+    "deadline_at": "2026-12-31T23:59:00+09:00",
+    "entry_actions": [
+      "app"
+    ],
+    "notes": "出典はセブン‐イレブン公式キャンペーンページ。アプリ会員限定、1日1回参加可。公式ページに購入条件の記載はなく、抽選参加自体に購入は不要と確認した。winnersは日次枠（1等毎日7名様、7のつく日は後半1等77名様、2等毎日5万名様、3等毎日20万名様）のため総数を単一値で表せずnullとし、内訳を本notesに記載した。",
+    "organizer": "株式会社セブン‐イレブン・ジャパン",
+    "platform": "アプリ（セブン‐イレブンアプリ）",
+    "prize": "1等：前半（12/1〜12/15）ダイヤモンド0.1ct／後半（12/16〜12/31）クーポン計10枚セット。2等：対象のセブンプレミアムお茶10円引きクーポン、3等：セブンマイル1マイル",
+    "result_method": "その場で抽選結果が表示される（当選時は24時間以内にアプリの「お知らせ」で通知）",
+    "source_url": "https://www.sej.co.jp/cmp/app_lottery2612/",
+    "title": "毎日挑戦！スロット抽選（セブン‐イレブンアプリ毎日抽選）",
+    "winners": null
+  },
+  {
+    "id": "prize-20261208-009",
+    "verified_at": "2026-12-08",
+    "status": "open",
+    "purchase_required": false,
+    "agent_entry": "not_stated",
+    "deadline_at": "2027-01-31T23:59:00+09:00",
+    "entry_actions": [
+      "follow",
+      "post"
+    ],
+    "notes": "出典はカルビー公式キャンペーンページ（応募規約）。カルビーPR部公式X（@calbee_PR）フォロー＋「#Jagabeeでほっこり」を付けた通常投稿で応募（リポスト・引用ポストは対象外、写真添付は任意）。抽選は3回に分けて実施（30名／40名／30名）。購入条件なし。なお賞品の受け取りには当選後に「カルビールビープログラム」アプリのインストールとアカウント連携が必要。",
+    "organizer": "カルビー株式会社",
+    "platform": "X",
+    "prize": "Jagabee うすしお味1年分（BOXタイプ73箱＝小袋365袋分、2回に分けて発送）",
+    "result_method": "当選者へ応募したXアカウント宛てに公式アカウント（@calbee_PR）からチャット（DM）で連絡",
+    "source_url": "https://www.calbee.co.jp/jagabee/hokkoricampaign/",
+    "title": "Jagabeeでほっこりキャンペーン",
+    "winners": 100
+  },
+  {
+    "id": "prize-20261208-010",
+    "verified_at": "2026-12-08",
+    "status": "open",
+    "purchase_required": false,
+    "agent_entry": "not_stated",
+    "deadline_at": "2026-12-18T23:59:00+09:00",
+    "entry_actions": [
+      "follow",
+      "post"
+    ],
+    "notes": "出典はサントリー公式キャンペーンページ。購入は不要だが、京都市内に設置された対象の「巨大かるた自販機」を現地で撮影し、その画像を添付してXにポスト＋伊右衛門公式X（@Iyemon_jp）フォローが必要なため、実質的に現地訪問が必須。対象自販機1台につき1回のみ、複数コース応募可（当選は一世帯・一住所につき1回）。",
+    "organizer": "サントリービバレッジ＆フード株式会社（サントリー）",
+    "platform": "X",
+    "prize": "ちはやふるコース：末次先生描き下ろし 千早と巨大かるた自販機アクリルスタンド（10名）／京都コース：京都「大橋亭」黒毛和牛すき焼き用 肩・モモ計250g（10名）／伊右衛門コース：サントリー緑茶 伊右衛門1年分 500ml×16ケース・384本（10名）",
+    "result_method": "当選者のみに2027年1月下旬に公式アカウントからXチャット（DM）で発送先登録フォームのURLを案内",
+    "source_url": "https://mobile.suntory.co.jp/cpn/softdrink/iyemon/202611021/",
+    "title": "巨大かるた自販機を探そう！キャンペーン",
+    "winners": 30
+  },
+  {
+    "id": "prize-20261208-011",
+    "verified_at": "2026-12-08",
+    "status": "open",
+    "purchase_required": false,
+    "agent_entry": "not_stated",
+    "deadline_at": null,
+    "entry_actions": [
+      "follow",
+      "repost"
+    ],
+    "notes": "出典は六甲バター公式プレスリリース。deadlineはdate_only: 2026-12-13（終了時刻はプレスリリースに記載がないためdeadline_atはnull）。QBB公式X（@qbb_official）フォロー＋該当投稿のリポストで応募完了、購入条件なし。当選発表方法はプレスリリースに記載なし。同一プレスリリース内のレシート応募（購入条件付き）およびInstagram第一弾は対象外として含めていない。なお第二弾（X）は2026-12-14〜12-27に別途実施予定と同リリースに記載あり。",
+    "organizer": "六甲バター株式会社（QBB）",
+    "platform": "X",
+    "prize": "オリジナルもちふわポーチ3種 各3名／ひとくちチーズデザート商品詰め合わせセット 21名",
+    "result_method": null,
+    "source_url": "https://prtimes.jp/main/html/rd/p/000000138.000097662.html",
+    "title": "QBB公式X サンリオコラボキャンペーン 第一弾（ひとくちチーズデザート×サンリオ）",
+    "winners": 30,
+    "deadline_date": "2026-12-13"
+  },
+  {
+    "id": "prize-20261208-012",
+    "verified_at": "2026-12-08",
+    "status": "open",
+    "purchase_required": false,
+    "agent_entry": "prohibited",
+    "deadline_at": "2026-12-11T23:59:00+09:00",
+    "entry_actions": [
+      "follow",
+      "repost"
+    ],
+    "notes": "公式注意事項に懸賞応募用アカウントやボットアカウントからの応募不可と明記",
+    "organizer": "株式会社KADOKAWA",
+    "platform": "X",
+    "prize": "えなこ氏直筆サイン色紙",
+    "result_method": "当選者へのみ2026年12月18日頃にXのDMで通知",
+    "source_url": "https://www.kadokawa.co.jp/topics/18635/",
+    "title": "『えなこ1stフォトエッセイ 復讐を着る』えなこ氏直筆サイン色紙プレゼントキャンペーン",
+    "winners": 5
+  },
+  {
+    "id": "prize-20261208-013",
+    "verified_at": "2026-12-08",
+    "status": "open",
+    "purchase_required": false,
+    "agent_entry": "not_stated",
+    "deadline_at": "2026-12-31T23:59:00+09:00",
+    "entry_actions": [
+      "follow",
+      "repost"
+    ],
+    "notes": "引用RPで感想投稿すると当選確率UP。当選人数・発表方法は公式本文に記載なし",
+    "organizer": "株式会社キルタイムコミュニケーション",
+    "platform": "X",
+    "prize": "楠元とうか先生直筆サイン色紙",
+    "result_method": null,
+    "source_url": "https://prtimes.jp/main/html/rd/p/000001069.000049835.html",
+    "title": "『不死探偵・冷堂紅葉』コミカライズ連載開始記念 Xフォロー＆RPキャンペーン",
+    "winners": null
+  },
+  {
+    "id": "prize-20261208-014",
+    "verified_at": "2026-12-08",
+    "status": "open",
+    "purchase_required": false,
+    "agent_entry": "not_stated",
+    "deadline_at": "2026-12-31T23:59:00+09:00",
+    "entry_actions": [
+      "follow",
+      "share"
+    ],
+    "notes": "LINEマンガ公式Xフォロー＋診断結果をXでシェア。当選人数は公式本文で確認できずnull",
+    "organizer": "LINE Digital Frontier株式会社",
+    "platform": "X",
+    "prize": "えらべるPay 10,000円分",
+    "result_method": null,
+    "source_url": "https://prtimes.jp/main/html/rd/p/000000548.000063705.html",
+    "title": "「次にハマるマンガ占い」フォロー＆シェアキャンペーン（LINEマンガ 宴 2026 WINTER）",
+    "winners": null
+  },
+  {
+    "id": "prize-20261208-015",
+    "verified_at": "2026-12-08",
+    "status": "open",
+    "purchase_required": false,
+    "agent_entry": "not_stated",
+    "deadline_at": "2026-12-13T23:59:00+09:00",
+    "entry_actions": [
+      "follow",
+      "form"
+    ],
+    "notes": "公式Xフォロー＋フォーム登録が必要。日本国内在住者限定",
+    "organizer": "株式会社アニプレックス",
+    "platform": "X / Webフォーム",
+    "prize": "ワダアルコ描き下ろしデジタル年賀状（応募者全員）／抽選で年賀ハガキ",
+    "result_method": "年賀ハガキは発送をもって発表に代える",
+    "source_url": "https://news.aniplex.co.jp/detail.html?id=71842",
+    "title": "『Fate/EXTRA Record』ムーンセルからの年賀状キャンペーン",
+    "winners": 128
+  },
+  {
+    "id": "prize-20261208-016",
+    "verified_at": "2026-12-08",
+    "status": "open",
+    "purchase_required": false,
+    "agent_entry": "not_stated",
+    "deadline_at": "2026-12-13T23:59:00+09:00",
+    "entry_actions": [
+      "follow",
+      "repost"
+    ],
+    "notes": "公式Xフォロー＋対象ポストをリポスト。発表方法は公式本文に記載なし",
+    "organizer": "株式会社ネクソン",
+    "platform": "X",
+    "prize": "レテ役・悠木碧さん直筆サイン色紙",
+    "result_method": null,
+    "source_url": "https://maplestory.nexon.co.jp/notice/view/?alias=bf8e610ca5ed4c789464ae91024675bd&id=all",
+    "title": "メイプルストーリー 新規職業 実装記念キャンペーン",
+    "winners": 5
+  },
+  {
+    "id": "prize-20261208-017",
+    "verified_at": "2026-12-08",
+    "status": "open",
+    "purchase_required": false,
+    "agent_entry": "not_stated",
+    "deadline_at": "2026-12-25T11:59:00+09:00",
+    "entry_actions": [
+      "follow",
+      "quote_repost"
+    ],
+    "notes": "ハッシュタグ付き引用リポスト。内訳は各3名。締切時刻は公式記載の11:59",
+    "organizer": "株式会社アソビズム",
+    "platform": "X",
+    "prize": "エコバッグ／ラーメンどんぶり（選べない）",
+    "result_method": null,
+    "source_url": "https://www.asobism.co.jp/social/dragonpoker/news/ranma.html",
+    "title": "『ドラゴンポーカー』×TVアニメ『らんま1/2』コラボ記念プレゼントキャンペーン",
+    "winners": 6
+  },
+  {
+    "id": "prize-20261208-018",
+    "verified_at": "2026-12-08",
+    "status": "open",
+    "purchase_required": false,
+    "agent_entry": "not_stated",
+    "deadline_at": "2026-12-15T23:59:00+09:00",
+    "entry_actions": [
+      "follow",
+      "repost"
+    ],
+    "notes": "日本国内在住者限定、非公開アカウント対象外",
+    "organizer": "株式会社EX",
+    "platform": "X",
+    "prize": "澤田姫さん直筆サイン色紙",
+    "result_method": "当選者へX DMおよびゲーム内メッセージで連絡",
+    "source_url": "https://ex-corp.co.jp/news/20261201.html",
+    "title": "『ミリオンモンスター』澤田姫さん直筆サイン色紙プレゼントキャンペーン",
+    "winners": 5
+  },
+  {
+    "id": "prize-20261208-019",
+    "verified_at": "2026-12-08",
+    "status": "open",
+    "purchase_required": false,
+    "agent_entry": "not_stated",
+    "deadline_at": "2026-12-15T15:59:00+09:00",
+    "entry_actions": [
+      "follow",
+      "repost"
+    ],
+    "notes": "締切時刻が15:59と早い点に注意。別途ゲーム内応募枠あり",
+    "organizer": "株式会社エムスタイル",
+    "platform": "X",
+    "prize": "宮下早紀さん直筆サイン色紙",
+    "result_method": "当選者へX DMまたはゲーム内メッセージで連絡",
+    "source_url": "https://www.atpress.ne.jp/news/653765",
+    "title": "「天空のアムネジア」宮下早紀さん直筆サイン色紙プレゼントキャンペーン（公式X応募分）",
+    "winners": 2
+  },
+  {
+    "id": "prize-20261208-020",
+    "verified_at": "2026-12-08",
+    "status": "open",
+    "purchase_required": false,
+    "agent_entry": "not_stated",
+    "deadline_at": null,
+    "deadline_date": "2026-12-31",
+    "entry_actions": [
+      "follow",
+      "repost"
+    ],
+    "notes": "応募期間は2026-12-01〜12-31。締切時刻の記載がないためdeadline_atはnull",
+    "organizer": "株式会社イマジカインフォス",
+    "platform": "X",
+    "prize": "日向夏先生サイン入り小説『薬屋のひとりごと 亡妃の秘宝』",
+    "result_method": null,
+    "source_url": "https://www.sankei.com/pressrelease/prtimes/XQAURTMWJJKXJH5XIQYQDTTDD4/",
+    "title": "『薬屋のひとりごと 猫猫のマージパズル』公式X開設記念フォロー＆リポストキャンペーン",
+    "winners": 10
+  },
+  {
+    "id": "prize-20261208-021",
+    "verified_at": "2026-12-08",
+    "status": "open",
+    "purchase_required": false,
+    "agent_entry": "not_stated",
+    "deadline_at": "2026-12-31T23:59:00+09:00",
+    "entry_actions": [
+      "free_member_registration",
+      "form"
+    ],
+    "notes": "無料会員登録後に応募。一人一回まで",
+    "organizer": "テレビ大阪（クラブTVO）",
+    "platform": "Web",
+    "prize": "缶バッジ「カラ松×たこるくん」",
+    "result_method": "発表は発送をもって代える",
+    "source_url": "https://club.tv-osaka.co.jp/present/?presentID=0000001190&presentKey=kd6589499898me88",
+    "title": "おそ松さん６局ネットありがとうの旅 缶バッジプレゼント（クラブTVO会員限定）",
+    "winners": 10
+  },
+  {
+    "id": "prize-20261208-022",
+    "verified_at": "2026-12-08",
+    "status": "open",
+    "purchase_required": false,
+    "agent_entry": "not_stated",
+    "deadline_at": "2027-01-31T23:59:00+09:00",
+    "entry_actions": [
+      "quiz",
+      "survey"
+    ],
+    "notes": "宮城県内在住者のみ。1人1回限り",
+    "organizer": "宮城県（環境政策課）",
+    "platform": "Web",
+    "prize": "Amazonギフトカード1万円分×1、1,000円分×10、他景品（選べない）",
+    "result_method": "発表は賞品の発送をもって代える",
+    "source_url": "https://www.pref.miyagi.jp/soshiki/kankyo-s/reduce-redelivery_nazotoki.html",
+    "title": "溶けゆく未来からの脱出～再配達防止謎解きキャンペーン",
+    "winners": 50
+  },
+  {
+    "id": "prize-20261208-023",
+    "verified_at": "2026-12-08",
+    "status": "open",
+    "purchase_required": false,
+    "agent_entry": "not_stated",
+    "deadline_at": null,
+    "deadline_date": "2026-12-18",
+    "entry_actions": [
+      "survey",
+      "form_or_postcard"
+    ],
+    "notes": "締切は12月18日必着、時刻記載なし。1人1通",
+    "organizer": "新潟市（広報課）",
+    "platform": "Web／はがき",
+    "prize": "新潟米「新之助」2kg",
+    "result_method": "発表は商品の発送をもって代える",
+    "source_url": "https://www.city.niigata.lg.jp/shisei/koho/kohoshi/shiho/new/info_07.html",
+    "title": "市報にいがた 読者アンケートとプレゼント（2876号）",
+    "winners": 5
+  },
+  {
+    "id": "prize-20261208-024",
+    "verified_at": "2026-12-08",
+    "status": "open",
+    "purchase_required": false,
+    "agent_entry": "not_stated",
+    "deadline_at": null,
+    "deadline_date": "2026-12-20",
+    "entry_actions": [
+      "form"
+    ],
+    "notes": "締切時刻の記載なし。同じ名前での応募は1通扱い",
+    "organizer": "鳥取市（広報メディア室）",
+    "platform": "Web／LINE／はがき",
+    "prize": "ドラッグストアエース お買物商品券500円",
+    "result_method": "発表は発送をもって代える",
+    "source_url": "https://www.city.tottori.lg.jp/site/newsletter/2556.html",
+    "title": "とっとり市報 令和8年12月号プレゼント",
+    "winners": 10
+  },
+  {
+    "id": "prize-20261208-025",
+    "verified_at": "2026-12-08",
+    "status": "open",
+    "purchase_required": false,
+    "agent_entry": "not_stated",
+    "deadline_at": "2026-12-23T23:59:00+09:00",
+    "entry_actions": [
+      "form"
+    ],
+    "notes": "全3期合計60名。確認した期は当選20名、申込は各期1人1回。購入は応募条件ではない",
+    "organizer": "ANA（ANA X）",
+    "platform": "Web",
+    "prize": "日本発国際線エコノミークラス往復航空券（対象路線から選択）",
+    "result_method": "当選者にeメールで通知",
+    "source_url": "https://www.ana.co.jp/ja/jp/mycampaign/int_tkt_present/",
+    "title": "ANA日本発国際線航空券が合計60名様にあたる！海外旅行応援キャンペーン",
+    "winners": 60
+  },
+  {
+    "id": "prize-20261208-026",
+    "verified_at": "2026-12-08",
+    "status": "open",
+    "purchase_required": false,
+    "agent_entry": "not_stated",
+    "deadline_at": null,
+    "deadline_date": "2027-02-28",
+    "entry_actions": [
+      "follow",
+      "repost_or_quote"
+    ],
+    "notes": "全5弾合計55名。全体終了日の時刻記載なし。購入条件のある現金枠は除外しX枠のみ",
+    "organizer": "株式会社みんなの銀行",
+    "platform": "X",
+    "prize": "声優・イラストレーターのサイン色紙、アクリルグッズ等（実施回により異なる）",
+    "result_method": "当選者にXのDMで連絡",
+    "source_url": "https://prtimes.jp/main/html/rd/p/000000307.000072105.html",
+    "title": "「好きがつながるキャンペーン」公式Xフォロー＆リポストキャンペーン",
+    "winners": 55
+  },
+  {
+    "id": "prize-20261208-027",
+    "verified_at": "2026-12-08",
+    "status": "open",
+    "purchase_required": false,
+    "agent_entry": "not_stated",
+    "deadline_at": null,
+    "deadline_date": "2026-12-20",
+    "entry_actions": [
+      "follow",
+      "repost"
+    ],
+    "notes": "実施期間は2026-12-10〜12-20で収集時点では開始前。時刻記載なし、発表方法は公式本文に記載なし",
+    "organizer": "株式会社JR東日本クロスステーション リテールカンパニー",
+    "platform": "X",
+    "prize": "トーキョー・オリジナルス おすすめ商品詰め合わせ",
+    "result_method": null,
+    "source_url": "https://prtimes.jp/main/html/rd/p/000001318.000082978.html",
+    "title": "トーキョー・オリジナルス ブランド誕生2周年プレゼントキャンペーン",
+    "winners": 10
+  },
+  {
+    "id": "prize-20261208-028",
+    "verified_at": "2026-12-08",
+    "status": "open",
+    "purchase_required": false,
+    "agent_entry": "not_stated",
+    "deadline_at": "2026-12-31T23:59:00+09:00",
+    "entry_actions": [
+      "follow",
+      "like",
+      "save",
+      "comment",
+      "form_optional"
+    ],
+    "notes": "公式ページに購入不要と明記。通常枠・特別枠各1名",
+    "organizer": "WS INTERNATIONAL株式会社（PSEデータバンク）",
+    "platform": "Instagram",
+    "prize": "Amazonギフトカード5万円分／PlayStation 5本体",
+    "result_method": "公式Instagramストーリーズで発表し当選者にDMで連絡",
+    "source_url": "https://pse-data-bank.jp/prcp/",
+    "title": "PSEデータバンク サービスリリース記念 Instagram年末プレゼントキャンペーン",
+    "winners": 2
+  },
+  {
+    "id": "prize-20261208-029",
+    "verified_at": "2026-12-08",
+    "status": "open",
+    "purchase_required": false,
+    "agent_entry": "not_stated",
+    "deadline_at": "2027-01-03T23:59:00+09:00",
+    "entry_actions": [
+      "follow",
+      "repost"
+    ],
+    "notes": "各回2名＋全ポスト枠2名。このXキャンペーン自体に購入条件はない",
+    "organizer": "株式会社ゲオストア",
+    "platform": "X",
+    "prize": "世界三大珍味ギフト／PlayStation 5／松阪牛ギフト／Nintendo Switch 2（回により異なる）",
+    "result_method": "当選者のみにXのDMで連絡",
+    "source_url": "https://prtimes.jp/main/html/rd/p/000000277.000141539.html",
+    "title": "ゲオ 買取アップキャンペーン連動 フォロー&リポストキャンペーン",
+    "winners": 8
+  },
+  {
+    "id": "prize-20261208-030",
+    "verified_at": "2026-12-08",
+    "status": "open",
+    "purchase_required": false,
+    "agent_entry": "prohibited",
+    "deadline_at": "2027-01-31T23:59:00+09:00",
+    "entry_actions": [
+      "app_install",
+      "account_link",
+      "app_measure"
+    ],
+    "notes": "契約有無は問わず購入不要。応募規約に自動プログラムを利用した応募が無効事由として明記",
+    "organizer": "ソニー損害保険株式会社",
+    "platform": "アプリ",
+    "prize": "RINGBELL ユニバース",
+    "result_method": "当選者にメールで通知",
+    "source_url": "https://from.sonysonpo.co.jp/topics/campaign/01122026gd_288516.html",
+    "title": "誕生月で勝負！チーム対抗戦キャンペーン",
+    "winners": 2
+  },
+  {
+    "id": "prize-20261208-031",
+    "verified_at": "2026-12-08",
+    "status": "open",
+    "purchase_required": false,
+    "agent_entry": "not_stated",
+    "deadline_at": "2026-12-31T23:59:00+09:00",
+    "entry_actions": [
+      "follow",
+      "repost"
+    ],
+    "notes": "購入条件のあるA賞・B賞枠は除外し、購入不要のX枠のみ",
+    "organizer": "おんせん県おおいたオンラインショップ（大分県公式ショップ）",
+    "platform": "X",
+    "prize": "ハローキティ×おんせん県おおいた コルクコースター",
+    "result_method": "発表は賞品の発送をもって代える",
+    "source_url": "https://www.sanrio.co.jp/news/campaign/kt-onsen-oita-20260917/",
+    "title": "「おんせん県おおいた × HELLO KITTY」キャンペーン（Xフォロー＆リポスト枠）",
+    "winners": 165
+  },
+  {
+    "id": "prize-20261208-032",
+    "verified_at": "2026-12-08",
+    "status": "open",
+    "purchase_required": false,
+    "title": "マイナビニュース公式Xフォロー&RPキャンペーン キットカット ホリデイサンタ3点セットプレゼント",
+    "organizer": "株式会社マイナビ（マイナビニュース）",
+    "prize": "キットカット ホリデイサンタ3点セット",
+    "winners": 3,
+    "entry_actions": [
+      "follow",
+      "repost"
+    ],
+    "deadline_at": "2026-12-17T23:59:00+09:00",
+    "result_method": "当選者にマイナビニュース公式XからDMで通知",
+    "source_url": "https://news.mynavi.jp/article/20261208-5453388/",
+    "platform": "X",
+    "agent_entry": "not_stated",
+    "notes": "日本国内在住者限定"
+  },
+  {
+    "id": "prize-20261208-033",
+    "verified_at": "2026-12-08",
+    "status": "open",
+    "purchase_required": false,
+    "title": "VOGUE BEAUTY AWARDS 2026 受賞製品プレゼントキャンペーン",
+    "organizer": "合同会社コンデナスト・ジャパン（VOGUE JAPAN）",
+    "prize": "VBA受賞製品",
+    "winners": 25,
+    "entry_actions": [
+      "follow",
+      "repost"
+    ],
+    "deadline_at": "2027-01-03T23:59:00+09:00",
+    "result_method": "当選者にVOGUE JAPAN公式XからDMで連絡",
+    "source_url": "https://www.vogue.co.jp/article/present-campaign-vba2026",
+    "platform": "X",
+    "agent_entry": "not_stated",
+    "notes": "対象3投稿のうち1件以上のリポストが必要。1アカウント1口"
+  },
+  {
+    "id": "prize-20261208-034",
+    "verified_at": "2026-12-08",
+    "status": "open",
+    "purchase_required": false,
+    "title": "ベルトラ空港送迎サービスXキャンペーン",
+    "organizer": "ベルトラ株式会社",
+    "prize": "えらべるPay最大500pt分",
+    "winners": 29,
+    "entry_actions": [
+      "follow",
+      "repost"
+    ],
+    "deadline_at": null,
+    "deadline_date": "2026-12-31",
+    "result_method": "抽選結果確認ページでその場で表示",
+    "source_url": "https://www.veltra.com/jp/promotion/x-cp-mobility/?cid=20261203",
+    "platform": "X",
+    "agent_entry": "not_stated",
+    "notes": "購入条件のあるWチャンス枠は除外し購入不要枠のみ。締切時刻の記載なし"
+  },
+  {
+    "id": "prize-20261208-035",
+    "verified_at": "2026-12-08",
+    "status": "open",
+    "purchase_required": false,
+    "title": "ふじっピオリジナル卓上カレンダープレゼントキャンペーン",
+    "organizer": "富士観光開発株式会社",
+    "prize": "ふじっピオリジナル卓上カレンダー（非売品）",
+    "winners": 70,
+    "entry_actions": [
+      "follow",
+      "repost"
+    ],
+    "deadline_at": null,
+    "deadline_date": "2026-12-20",
+    "result_method": "当選者へ各SNSのDMで連絡",
+    "source_url": "https://www.sankei.com/pressrelease/prtimes/JKSJAZK7O5KSZAUYP6P47KJ3GE/",
+    "platform": "X / Instagram",
+    "agent_entry": "not_stated",
+    "notes": "締切時刻の記載なし"
+  },
+  {
+    "id": "prize-20261208-036",
+    "verified_at": "2026-12-08",
+    "status": "open",
+    "purchase_required": false,
+    "title": "Sansan KBCオーガスタゴルフトーナメント2026 クイズキャンペーン（12月）",
+    "organizer": "Sansan株式会社",
+    "prize": "オデッセイ TRTL MAX Square 2 Square パター",
+    "winners": 1,
+    "entry_actions": [
+      "quiz",
+      "survey",
+      "form"
+    ],
+    "deadline_at": null,
+    "deadline_date": "2026-12-31",
+    "result_method": "応募フォームの電話番号宛てに当選連絡",
+    "source_url": "https://www.golfdigest.co.jp/special/discover/sansan/2026/quiz/12/",
+    "platform": "Web",
+    "agent_entry": "not_stated",
+    "notes": "クイズ正解者が抽選対象。締切時刻の記載なし"
+  },
+  {
+    "id": "prize-20261208-037",
+    "verified_at": "2026-12-08",
+    "status": "open",
+    "purchase_required": false,
+    "title": "「大人のための粉ミルク おなかにやさしい」プレゼントキャンペーン（12月締切分）",
+    "organizer": "雪印ビーンスターク株式会社",
+    "prize": "大人のための粉ミルク スティック1箱／お試しサンプル",
+    "winners": 310,
+    "entry_actions": [
+      "form"
+    ],
+    "deadline_at": "2026-12-31T23:59:00+09:00",
+    "result_method": "発表は賞品の発送をもって代える",
+    "source_url": "https://www.iza.ne.jp/pressrelease/prtimes/7UVIEO4UPJMH7PJY6P3AVYBHAQ/",
+    "platform": "Web",
+    "agent_entry": "not_stated",
+    "notes": "本賞10名＋サンプル300名"
+  },
+  {
+    "id": "prize-20261208-038",
+    "verified_at": "2026-12-08",
+    "status": "open",
+    "purchase_required": false,
+    "title": "青森県産米アンケートキャンペーン（12月分）",
+    "organizer": "青森米本部",
+    "prize": "青森県産米「青天の霹靂」5kg",
+    "winners": 3,
+    "entry_actions": [
+      "survey",
+      "form"
+    ],
+    "deadline_at": null,
+    "deadline_date": "2026-12-31",
+    "result_method": "発表は賞品の発送をもって代える",
+    "source_url": "https://aomori-komehonbu.gr.jp/aomorimai-campaign/",
+    "platform": "Web",
+    "agent_entry": "not_stated",
+    "notes": "毎月実施。締切時刻の記載なし"
+  },
+  {
+    "id": "prize-20261208-039",
+    "verified_at": "2026-12-08",
+    "status": "open",
+    "purchase_required": false,
+    "title": "Xプレゼントキャンペーン「#わたしの推し針宣言」",
+    "organizer": "藤久株式会社（クラフトハートトーカイ）",
+    "prize": "かぎ針セット",
+    "winners": 2,
+    "entry_actions": [
+      "follow",
+      "repost",
+      "post"
+    ],
+    "deadline_at": "2026-12-13T23:59:00+09:00",
+    "result_method": null,
+    "source_url": "https://prtimes.jp/main/html/rd/p/000000277.000006478.html",
+    "platform": "X",
+    "agent_entry": "not_stated",
+    "notes": "指定ハッシュタグ付き投稿が必要。発表方法は公式本文に記載なし"
+  },
+  {
+    "id": "prize-20261208-040",
+    "verified_at": "2026-12-08",
+    "status": "open",
+    "purchase_required": false,
+    "title": "『セブン』4K版 SNSプレゼントキャンペーン（Filmarksリバイバル）",
+    "organizer": "株式会社つみき（Filmarks）",
+    "prize": "『セブン』イラストTシャツ",
+    "winners": 7,
+    "entry_actions": [
+      "follow",
+      "repost"
+    ],
+    "deadline_at": "2027-01-15T23:59:00+09:00",
+    "result_method": "当選者に公式アカウントよりDMで連絡",
+    "source_url": "https://filmaga.filmarks.com/articles/338084/",
+    "platform": "X / Instagram",
+    "agent_entry": "not_stated",
+    "notes": "購入条件のある劇場鑑賞枠は除外しSNS枠のみ"
+  },
+  {
+    "id": "prize-20261208-041",
+    "verified_at": "2026-12-08",
+    "status": "open",
+    "purchase_required": false,
+    "title": "スケボーン 地球遊びコンプリート プレゼントキャンペーン",
+    "organizer": "ビーズ株式会社（DUBSTACK）",
+    "prize": "スケボーン地球遊びコンプリートセット",
+    "winners": 1,
+    "entry_actions": [
+      "follow",
+      "repost"
+    ],
+    "deadline_at": null,
+    "deadline_date": "2026-12-13",
+    "result_method": "当選者へ公式XのDMで連絡",
+    "source_url": "https://pr.be-s.co.jp/pdf/208/",
+    "platform": "X",
+    "agent_entry": "not_stated",
+    "notes": "締切時刻の記載なし。日本国内在住者限定"
+  }
+]
